@@ -125,14 +125,14 @@ input {
 
 .hero-image {
   object-fit: cover;
-  object-position: center;
-  filter: saturate(0.82) contrast(1.08);
+  object-position: 72% center;
+  filter: saturate(0.9) contrast(1.04);
 }
 
 .hero-overlay {
   background:
-    linear-gradient(90deg, rgba(4, 18, 42, 0.96) 0%, rgba(4, 28, 68, 0.68) 42%, rgba(9, 10, 12, 0.26) 76%),
-    linear-gradient(180deg, rgba(9, 10, 12, 0.08), rgba(4, 18, 42, 0.82));
+    linear-gradient(90deg, rgba(4, 18, 42, 0.96) 0%, rgba(4, 28, 68, 0.74) 38%, rgba(9, 10, 12, 0.16) 76%),
+    linear-gradient(180deg, rgba(9, 10, 12, 0.02), rgba(4, 18, 42, 0.8));
 }
 
 .hero-content {
@@ -334,6 +334,33 @@ blockquote {
   max-width: 620px;
   color: rgba(255, 255, 255, 0.72);
   font-size: 18px;
+}
+
+.gesture-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  gap: clamp(28px, 5vw, 70px);
+  align-items: center;
+  padding: clamp(70px, 9vw, 120px) clamp(20px, 6vw, 86px);
+  background: #eee8dc;
+}
+
+.gesture-feature img {
+  width: 100%;
+  min-height: 420px;
+  max-height: 640px;
+  object-fit: cover;
+  object-position: 64% center;
+  filter: saturate(0.85) contrast(1.06);
+}
+
+.gesture-feature div {
+  max-width: 620px;
+}
+
+.gesture-feature p:last-child {
+  margin: 24px 0 0;
+  color: var(--muted);
 }
 
 .event-list {
@@ -556,7 +583,7 @@ footer p {
   }
 
   .hero-image {
-    object-position: 58% center;
+    object-position: 66% center;
   }
 
   .hero-content {
@@ -574,8 +601,13 @@ footer p {
   .text-columns,
   .positions,
   .media-grid,
-  .values-strip {
+  .values-strip,
+  .gesture-feature {
     grid-template-columns: 1fr;
+  }
+
+  .gesture-feature img {
+    min-height: 280px;
   }
 
   .position-card {

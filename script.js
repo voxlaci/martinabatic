@@ -24,6 +24,9 @@ const translations = {
     "vision.eyebrow": "Artistic Vision",
     "vision.quote": "Listening is not passive. It is the beginning of responsibility, communication and musical transformation.",
     "vision.body": "Her artistic work is grounded in curiosity, discipline and human connection: why choirs matter, how professional ensembles develop their shared sound, and how music can carry beauty without losing urgency.",
+    "gesture.eyebrow": "Gesture",
+    "gesture.title": "The body listens before the sound arrives.",
+    "gesture.body": "In rehearsal and performance, Martina's work is carried through attention, breath, hands and trust: a language of precision that opens space for singers to respond together.",
     "calendar.eyebrow": "Calendar",
     "calendar.title": "Selected engagements",
     "calendar.gulbenkian": "Concerts, symphonic projects and ambitious choral repertoire.",
@@ -80,6 +83,9 @@ const translations = {
     "vision.eyebrow": "Visão Artística",
     "vision.quote": "Escutar não é passivo. É o início da responsabilidade, da comunicação e da transformação musical.",
     "vision.body": "O seu trabalho artístico assenta em curiosidade, disciplina e ligação humana: porque importam os coros, como se desenvolve um som comum e como a música pode transportar beleza sem perder urgência.",
+    "gesture.eyebrow": "Gesto",
+    "gesture.title": "O corpo escuta antes de o som chegar.",
+    "gesture.body": "No ensaio e em concerto, o trabalho de Martina passa pela atenção, respiração, mãos e confiança: uma linguagem de precisão que abre espaço para os cantores responderem em conjunto.",
     "calendar.eyebrow": "Agenda",
     "calendar.title": "Compromissos selecionados",
     "calendar.gulbenkian": "Concertos, projetos sinfónicos e repertório coral ambicioso.",
@@ -136,6 +142,9 @@ const translations = {
     "vision.eyebrow": "Umetniška vizija",
     "vision.quote": "Poslušanje ni pasivno. Je začetek odgovornosti, komunikacije in glasbene preobrazbe.",
     "vision.body": "Njeno umetniško delo temelji na radovednosti, disciplini in človeški povezanosti: zakaj so zbori pomembni, kako profesionalni ansambli razvijajo skupen zvok in kako glasba nosi lepoto brez izgube nujnosti.",
+    "gesture.eyebrow": "Gesta",
+    "gesture.title": "Telo posluša, še preden zazveni zvok.",
+    "gesture.body": "Na vajah in koncertih se Martinino delo prenaša skozi pozornost, dih, roke in zaupanje: jezik natančnosti, ki pevcem odpira prostor za skupen odziv.",
     "calendar.eyebrow": "Koledar",
     "calendar.title": "Izbrani angažmaji",
     "calendar.gulbenkian": "Koncerti, simfonični projekti in ambiciozen zborovski repertoar.",
@@ -166,8 +175,69 @@ const translations = {
     "contact.body": "Gostujoče dirigiranje, festivali, mojstrski tečaji, mediji, zastopanje in umetniška sodelovanja.",
     "contact.button": "Javni profil",
     "footer.role": "Mednarodna zborovska dirigentka"
+  },
+  fr: {
+    "nav.about": "À propos",
+    "nav.vision": "Vision",
+    "nav.calendar": "Agenda",
+    "nav.media": "Médias",
+    "nav.contact": "Contact",
+    "hero.eyebrow": "Cheffe de choeur internationale",
+    "hero.line": "La musique commence par l'écoute.",
+    "hero.primary": "Découvrir Martina",
+    "hero.secondary": "Prochains concerts",
+    "intro.eyebrow": "Direction artistique",
+    "intro.title": "Bâtir des communautés musicales.",
+    "intro.lead": "Martina Batič est l'une des grandes cheffes de choeur de sa génération. Par l'écoute, l'excellence artistique et le lien humain, elle transforme les ensembles professionnels en communautés de confiance, de précision et d'expression.",
+    "positions.since2024": "Depuis 2024",
+    "positions.gulbenkianTitle": "Cheffe principale",
+    "positions.since2023": "Depuis 2023",
+    "positions.danishTitle": "Cheffe principale",
+    "positions.radioTitle": "Directrice musicale",
+    "about.eyebrow": "À propos",
+    "about.title": "Un parcours européen fait de son, de confiance et d'attention partagée.",
+    "about.p1": "Née à Šempeter pri Gorici, en Slovénie, et basée à Ljubljana, Martina Batič a construit une carrière internationale portée par une musicalité raffinée et une direction artistique profondément humaine.",
+    "about.p2": "Après des études à l'Académie de musique de Ljubljana, elle obtient avec distinction un master en direction chorale à l'Université de musique et des arts du spectacle de Munich. Son prix Eric Ericson en 2006 marque un tournant international décisif.",
+    "vision.eyebrow": "Vision artistique",
+    "vision.quote": "Écouter n'est pas passif. C'est le début de la responsabilité, de la communication et de la transformation musicale.",
+    "vision.body": "Son travail artistique repose sur la curiosité, la discipline et le lien humain : pourquoi les choeurs comptent, comment les ensembles professionnels développent un son partagé et comment la musique peut porter la beauté sans perdre son urgence.",
+    "gesture.eyebrow": "Geste",
+    "gesture.title": "Le corps écoute avant que le son n'arrive.",
+    "gesture.body": "En répétition comme en concert, le travail de Martina passe par l'attention, le souffle, les mains et la confiance : un langage de précision qui ouvre aux chanteurs un espace de réponse commune.",
+    "calendar.eyebrow": "Agenda",
+    "calendar.title": "Engagements sélectionnés",
+    "calendar.gulbenkian": "Concerts, projets symphoniques et répertoire choral ambitieux.",
+    "calendar.danish": "Répertoire nordique, musique contemporaine et collaborations internationales.",
+    "calendar.international": "International",
+    "calendar.guest": "Direction invitée",
+    "calendar.guestBody": "Choeurs professionnels, festivals, masterclasses et projets spéciaux en Europe.",
+    "repertoire.eyebrow": "Répertoire",
+    "repertoire.title": "Du son a cappella intime aux grandes oeuvres chorales-orchestrales.",
+    "media.recordings": "Enregistrements",
+    "media.recordingsTitle": "Projets et albums sélectionnés",
+    "media.recordingsBody": "Enregistrements, liens de streaming, critiques et projets collaboratifs pourront être réunis ici lors de la préparation du catalogue officiel.",
+    "media.request": "Demander les documents",
+    "media.press": "Presse",
+    "media.pressTitle": "Biographie et kit média",
+    "media.pressBody": "Biographie professionnelle, portraits, textes de presse et matériaux prêts pour festivals, orchestres et ensembles.",
+    "media.enquiries": "Demandes médias",
+    "media.videos": "Vidéos",
+    "media.videosTitle": "Direction, interviews, masterclasses",
+    "media.videosBody": "Archives vidéo de concerts, interviews, extraits pédagogiques et apparitions en festival.",
+    "media.submit": "Envoyer une demande",
+    "masterclasses.eyebrow": "Masterclasses",
+    "masterclasses.title": "Pour jeunes chefs et ensembles professionnels.",
+    "masterclasses.p1": "Les thèmes incluent la direction artistique, la technique de répétition, l'interprétation, le son choral, la communication, l'écoute et le développement d'ensembles professionnels.",
+    "masterclasses.p2": "Son enseignement s'adresse particulièrement aux chefs qui explorent responsabilité, autorité et collaboration dans la culture chorale contemporaine.",
+    "contact.eyebrow": "Contact",
+    "contact.title": "Demandes professionnelles",
+    "contact.body": "Direction invitée, festivals, masterclasses, médias, représentation et collaborations artistiques.",
+    "contact.button": "Profil public",
+    "footer.role": "Cheffe de choeur internationale"
   }
 };
+
+const languageStorageKey = "martina-language-v2";
 
 const aiAnswers = {
   positions: "Martina Batič is Principal Conductor of the Gulbenkian Choir in Lisbon since 2024 and Chief Conductor of the Danish National Vocal Ensemble in Copenhagen since 2023. She was Music Director of Chœur de Radio France from 2018 to 2022.",
@@ -187,14 +257,14 @@ const setLanguage = (lang) => {
   document.querySelectorAll("[data-lang]").forEach((button) => {
     button.classList.toggle("is-active", button.dataset.lang === lang);
   });
-  localStorage.setItem("martina-language", lang);
+  localStorage.setItem(languageStorageKey, lang);
 };
 
 document.querySelectorAll("[data-lang]").forEach((button) => {
   button.addEventListener("click", () => setLanguage(button.dataset.lang));
 });
 
-setLanguage(localStorage.getItem("martina-language") || "en");
+setLanguage(localStorage.getItem(languageStorageKey) || "sl");
 
 const currentUrl = () => window.location.href.split("#")[0];
 

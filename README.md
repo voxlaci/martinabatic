@@ -19,7 +19,8 @@ http://127.0.0.1:8770/
 - `index.html` - page content and semantic structure
 - `styles.css` - responsive editorial design
 - `script.js` - language switcher, share rail and Ask AI concierge
-- `assets/hero-conductor.png` - generated editorial hero placeholder
+- `assets/martina-portrait.jpg` - public artist portrait from OUR Recordings/Wix media
+- `assets/hero-conductor.png` - generated editorial conducting-hands image, now used lower on the page
 
 ## Deployment
 
