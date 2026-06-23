@@ -286,10 +286,68 @@ h3 {
   background: var(--midnight);
 }
 
-.position-card p:last-child {
+.position-card h3 + p {
   margin: 18px 0 0;
   color: currentColor;
   opacity: 0.72;
+}
+
+.career-link {
+  display: inline-flex;
+  margin-top: 28px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid currentColor;
+  color: currentColor;
+  font-size: 12px;
+  font-weight: 900;
+  opacity: 0.86;
+  text-transform: uppercase;
+}
+
+.career-link:hover {
+  opacity: 1;
+}
+
+.career-links {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(32px, 6vw, 86px);
+  padding: clamp(70px, 9vw, 118px) clamp(20px, 6vw, 86px);
+  color: white;
+  background: #111;
+}
+
+.career-link-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.career-link-grid a {
+  min-height: 150px;
+  padding: 24px;
+  background: #151515;
+}
+
+.career-link-grid a:hover {
+  background: var(--midnight);
+}
+
+.career-link-grid span {
+  display: block;
+  margin-bottom: 14px;
+  color: var(--slovenia-sky);
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.career-link-grid strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: clamp(27px, 3vw, 42px);
+  line-height: 1;
 }
 
 .section-heading {
@@ -602,7 +660,9 @@ footer p {
   .positions,
   .media-grid,
   .values-strip,
-  .gesture-feature {
+  .gesture-feature,
+  .career-links,
+  .career-link-grid {
     grid-template-columns: 1fr;
   }
 
