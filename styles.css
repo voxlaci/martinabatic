@@ -3,9 +3,11 @@
   --stone: #c9c0b0;
   --charcoal: #151515;
   --ink: #202126;
-  --midnight: #111a28;
-  --blue: #1b2f48;
-  --gold: #b99b5f;
+  --midnight: #002f6c;
+  --blue: #005da4;
+  --slovenia-red: #d50000;
+  --slovenia-sky: #72b6e6;
+  --gold: #d50000;
   --muted: #6f6a60;
   --line: rgba(32, 33, 38, 0.14);
   --serif: "Cormorant Garamond", Georgia, serif;
@@ -76,14 +78,14 @@ input {
 
 .nav a:hover {
   opacity: 1;
-  color: #f3dca0;
+  color: var(--slovenia-sky);
 }
 
 .language-switch {
   display: inline-flex;
   gap: 4px;
   padding: 4px;
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   background: rgba(255, 255, 255, 0.08);
 }
 
@@ -129,8 +131,8 @@ input {
 
 .hero-overlay {
   background:
-    linear-gradient(90deg, rgba(9, 10, 12, 0.94) 0%, rgba(9, 10, 12, 0.66) 40%, rgba(9, 10, 12, 0.24) 74%),
-    linear-gradient(180deg, rgba(9, 10, 12, 0.1), rgba(9, 10, 12, 0.78));
+    linear-gradient(90deg, rgba(4, 18, 42, 0.96) 0%, rgba(4, 28, 68, 0.68) 42%, rgba(9, 10, 12, 0.26) 76%),
+    linear-gradient(180deg, rgba(9, 10, 12, 0.08), rgba(4, 18, 42, 0.82));
 }
 
 .hero-content {
@@ -200,7 +202,7 @@ h3 {
 }
 
 .button.primary {
-  color: #171717;
+  color: white;
   border-color: var(--gold);
   background: var(--gold);
 }
@@ -225,7 +227,7 @@ h3 {
 
 .hero-status span {
   padding-left: 16px;
-  border-left: 1px solid rgba(185, 155, 95, 0.75);
+  border-left: 1px solid rgba(213, 0, 0, 0.82);
 }
 
 .band,
@@ -261,7 +263,7 @@ h3 {
 .values-strip span {
   padding: 30px clamp(20px, 5vw, 56px);
   border-right: 1px solid rgba(255, 255, 255, 0.12);
-  color: #f3dca0;
+  color: var(--slovenia-sky);
   font-family: var(--serif);
   font-size: clamp(30px, 4vw, 52px);
 }
@@ -314,7 +316,7 @@ h3 {
 .quote-band {
   color: white;
   background:
-    linear-gradient(135deg, rgba(17, 26, 40, 0.98), rgba(28, 45, 68, 0.96)),
+    linear-gradient(135deg, rgba(0, 47, 108, 0.98), rgba(0, 93, 164, 0.92)),
     var(--midnight);
 }
 
@@ -409,7 +411,7 @@ blockquote {
 .media-grid a {
   display: inline-block;
   margin-top: 34px;
-  color: #f3dca0;
+  color: var(--slovenia-sky);
   font-weight: 800;
 }
 
@@ -444,8 +446,8 @@ blockquote {
 .share-rail a,
 .ai-toggle,
 .ai-panel button {
-  border: 1px solid rgba(185, 155, 95, 0.48);
-  color: #171717;
+  border: 1px solid rgba(213, 0, 0, 0.48);
+  color: white;
   background: var(--gold);
   cursor: pointer;
   font-weight: 900;
